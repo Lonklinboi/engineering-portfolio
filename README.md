@@ -2,6 +2,6 @@
 
 **Luke Conklin**
 
-Welcome to my engineering portfolio.
+Welcome to my engineering project display.
 
 
